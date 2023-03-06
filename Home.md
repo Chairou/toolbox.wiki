@@ -5,9 +5,9 @@ A simple and minimally dependent Golang toolbox and development library. Contact
 After nearly 20 years of technical work, I found that I didn't have much accumulation. Therefore, I started this project to create a tool library seriously. First, I can accumulate and improve my skills. Second, it's convenient for everyone to use together. Third, once I leave the job, I have confidence. Please also focus on the three reasons for open source work. The road ahead is long, and take care.
 
 ## Goals:
-    Simple, easy to use out of the box
-    Try to functionize and reduce state
-    Complete test cases
+    1.Simple, easy to use out of the box
+    2.Try to functionize and reduce state
+    3.Complete test cases
 
 ## Directory:
 
